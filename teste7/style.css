@@ -1,0 +1,67 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: brown;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100vh;
+}
+
+header {
+    margin: 10px;
+}
+
+header h1 {
+    color: #fff;
+    text-align: center;
+    text-shadow: 2px 2px 1px rgba(0, 0, 0, 0.488);
+}
+
+main {
+    width: 55vw;
+    margin: auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+section.banco {
+    display: flex;
+    flex-direction: column;
+}
+section.banco h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+section.banco p {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+input#Inum {
+    width: 30%;
+    align-self: center;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+button#eventuar {
+    width: 30%;
+    border: none;
+    border-radius: 8px;
+    align-self: center;
+    background-color: brown;
+    color: #fff;
+    padding: 5px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.492);
+}
+
+button#eventuar:hover {
+    cursor: pointer;
+    background-color: rgb(187, 60, 60);
+    transition: 0.2s ease-in-out;
+}
